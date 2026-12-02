@@ -16,6 +16,6 @@ This RAG project was implemented as a learning exercise using Langgraph. The obj
 
  Start the agent from its directory using
 
-```text
-python RAG_Project-candidate_selection_001.py
-```
+   ```text
+   python RAG_Project-candidate_selection_001.py
+   ```
