@@ -3,9 +3,10 @@ This RAG project was implemented as a learning exercise. The objective of the pr
 
 ## Setup
 
-    1. Install Python 3.13 or newer.
-    2. Authenticate with set ANTHROPIC_API_KEY, VOYAGE_API_KEY, FIRECRAWL_API_KEY in your environment or in a .env file in this directory:
-    ```text
+1. Install Python 3.13 or newer.
+2. Authenticate with set ANTHROPIC_API_KEY, VOYAGE_API_KEY, FIRECRAWL_API_KEY in your environment or in a .env file in this directory:
+
+   ```text
       ANTHROPIC_API_KEY = your-key
       VOYAGE_API_KEY = your-key2
       FIRECRAWL_API_KEY = your-key3
