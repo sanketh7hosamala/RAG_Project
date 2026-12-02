@@ -1,5 +1,5 @@
 # RAG_Project
-This RAG project was implemented as a learning exercise. The objective of the project is to read candidate information from VoyageAI and scrape information from their Linkedin profile using FireCrawlLoader and save it in a ChromaDB. The model is then connected to an LLM to run queries on the Candidate over command line. The entire project was built using LangGraph module in Python
+This RAG project was implemented as a learning exercise using Langgraph for RAG. The objective of the project is to read candidate information from VoyageAI and scrape information from their Linkedin profile using FireCrawlLoader and save it in a ChromaDB. The model is then connected to an LLM to run queries on the Candidate over command line. The entire project was built using LangGraph module in Python
 
 ## Setup
 
